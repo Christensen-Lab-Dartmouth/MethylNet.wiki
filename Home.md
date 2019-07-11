@@ -13,4 +13,6 @@ The goal of this wiki is to build upon concepts introduced in https://github.com
 
 The MethylNet API documentation and usage of all of its classes and functions can be found here: https://christensen-lab-dartmouth.github.io/MethylNet/  
 
+Please take a look at the example scripts for usage of how to run the complete pipeline.
+
 We're going to continue the analysis of our sample dataset (GSE87571) demonstrated in https://github.com/Christensen-Lab-Dartmouth/PyMethylProcess/wiki , so as a prerequisite please read through that wiki before continuing.
