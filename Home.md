@@ -2,9 +2,9 @@ Welcome to the MethylNet wiki!
 
 Levy, J. J., Titus, A. J., Petersen, C. L., Chen, Y., Salas, L. A., & Christensen, B. C. (2019). MethylNet: A Modular Deep Learning Approach to Methylation Prediction. BioRxiv, 692665. https://doi.org/10.1101/692665
 
-This repository was designed to create a convenience tool for deep learning biological discovery in the methylation space, a tool that could be scaled to high-throughput workflows in the future.
+This convenient command line tool was designed for deep learning biological discovery in the methylation space, a tool that could be scaled to high-throughput workflows in the future.
 
-The goal of this wiki is to build upon concepts introduced in https://github.com/Christensen-Lab-Dartmouth/PyMethylProcess/wiki , and show how you can conduct the following deep learning tasks on methylation data:
+The goal of this wiki is to build upon concepts introduced in https://github.com/Christensen-Lab-Dartmouth/PyMethylProcess/wiki , and show how you can conduct the following deep learning tasks on methylation data. The package comes with many options for each, so we'll try to explain what is happening:
 
 1. Embeddings  
 2. Predictions (regression, classification)
