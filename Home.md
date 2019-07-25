@@ -16,3 +16,5 @@ The MethylNet API documentation and usage of all of its classes and functions ca
 Please take a look at the example scripts for usage of how to run the complete pipeline.
 
 We're going to continue the analysis of our sample dataset (GSE87571) demonstrated in https://github.com/Christensen-Lab-Dartmouth/PyMethylProcess/wiki , so as a prerequisite please read through that wiki before continuing.
+
+Note: Alternatively, a quick way to generate a MethylationArray object is to make 2 Pandas DataFrames, one for the beta values (rows are sample names, columns cpgs), and one for the pheno data (rows sample names), create a python dictionary with keys "beta" and "pheno", store the dataframes with those keys, and then serialize the dictionary using pickle.
